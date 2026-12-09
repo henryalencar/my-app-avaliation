@@ -1,25 +1,45 @@
 {
   "expo": {
-    "name": "my-app",
-    "slug": "my-app",
+    "scheme": "pixelcritic",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "name": "PixelCritic",
+    "slug": "pixelcritic",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./src/assets/logoPixelCritic.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#100E17",
+        "foregroundImage": "./src/assets/logoPixelCritic.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.anonymous.pixelcritic"
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-image-picker",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./src/assets/logoPixelCritic.png",
+          "imageWidth": 300,
+          "resizeMode": "contain",
+          "backgroundColor": "#100E17",
+          "dark": {
+            "backgroundColor": "#100E17"
+          }
+        }
+      ]
+    ]
   }
 }
